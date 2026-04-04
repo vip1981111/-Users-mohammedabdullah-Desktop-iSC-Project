@@ -8,17 +8,23 @@ This repository is part of a portfolio of iOS mobile applications developed by v
 **Platform:** iOS (expected)
 **Repository:** `-Users-mohammedabdullah-Desktop-iSC-Project`
 
-This project is the 10th application in a series of iOS apps (see the [December 30 Plan](https://github.com/vip1981111/unit-master/blob/main/خطة-30-ديسمبر.md) for the full roadmap). The other 9 apps in the portfolio include:
+This project is part of a portfolio of 13+ iOS apps (see the [December 30 Plan](https://github.com/vip1981111/unit-master/blob/main/خطة-30-ديسمبر.md) and [apps-status-april-2026.md](apps-status-april-2026.md) for the full roadmap). The apps in the portfolio include:
 
 1. Quick Notes Pro+ (published)
-2. AllMeasure (under review)
-3. Hydro Reminder (ready for submission)
-4. Quotezia (ready for submission)
-5. QR Pro Scanner (rejected — needs IAP metadata fix)
-6. Masroofy — expense tracker (under review)
-7. MySubs++ — subscription tracker (ready for submission)
-8. Eltizami — habit tracker (uploaded)
+2. Quotezia (published)
+3. AllMeasure (ready for submission)
+4. Hydro Reminder v1.0.1 (ready for submission)
+5. MySubs++ — subscription tracker (ready for submission)
+6. Masroofy — expense tracker (98% ready)
+7. QR Pro Scanner (rejected — needs IAP metadata fix & rebuild)
+8. Eltizami — habit tracker (uploaded to App Store Connect)
 9. Taqwimi++ — calendar app (built and tested)
+10. MushafBlue — Quran app (70% complete)
+11. Tarkiz — focus/productivity app (in development)
+12. AdMaker Pro (waiting for review)
+13. TasksCall — task manager (Swift, in development)
+
+**Firebase Status (April 2026 audit):** No apps currently use Firebase. All apps use direct AdMob integration and local storage (Hive, SQLite, SharedPreferences).
 
 ## Repository Status
 
